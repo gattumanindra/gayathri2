@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For The Girl I Love ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Segoe UI",Arial,sans-serif;
+    background:#08000f;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* =========================
+   BACKGROUND
+========================= */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+        radial-gradient(circle at 20% 20%,rgba(255,0,128,.20),transparent 25%),
+        radial-gradient(circle at 80% 30%,rgba(145,0,255,.20),transparent 30%),
+        radial-gradient(circle at 50% 80%,rgba(255,0,70,.15),transparent 30%);
+    pointer-events:none;
+    z-index:-2;
+}
+
+/* Moving love symbols */
+.love-background{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:0;
+}
+
+.love-symbol{
+    position:absolute;
+    bottom:-80px;
+    user-select:none;
+    opacity:0;
+    animation:loveFloat linear forwards;
+    filter:drop-shadow(0 0 8px rgba(255,80,170,.8));
+}
+
+@keyframes loveFloat{
+    0%{
+        transform:translateY(0) translateX(0) rotate(0deg) scale(.7);
+        opacity:0;
+    }
+    10%{opacity:.9;}
+    50%{
+        transform:translateY(-50vh) translateX(40px) rotate(180deg) scale(1);
+    }
+    100%{
+        transform:translateY(-115vh) translateX(-50px) rotate(360deg) scale(1.2);
+        opacity:0;
+    }
+}
+
+/* Keep the main content above moving background */
+#main{
+    position:relative;
+    z-index:2;
+}
+
+/* =========================
+   OPENING SCREEN
+========================= */
+
+#opening{
+    position:fixed;
+    inset:0;
+    background:radial-gradient(circle at center,#3a003b,#100014 55%,#020005);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    z-index:9999;
+    transition:1.2s;
+    padding:20px;
+}
+
+.open-box{
+    width:min(700px,95%);
+    padding:50px 25px;
+    border-radius:35px;
+    background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.2);
+    backdrop-filter:blur(20px);
+    box-shadow:0 0 80px rgba(255,0,130,.3);
+}
+
+.open-heart{
+    font-size:90px;
+    animation:heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat{
+    0%,100%{transform:scale(1);}
+    25%{transform:scale(1.18);}
+    45%{transform:scale(1);}
+}
+
+.open-box h1{
+    font-size:clamp(35px,7vw,70px);
+    margin:20px 0;
+    background:linear-gradient(90deg,#ff75c8,#fff,#ff4fa3);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+}
+
+.open-box p{
+    color:#ffd8ed;
+    font-size:19px;
+    margin-bottom:30px;
+    line-height:1.7;
+}
+
+.open-button{
+    border:none;
+    padding:18px 35px;
+    border-radius:50px;
+    background:linear-gradient(45deg,#ff006f,#ff4fa3,#a000ff);
+    color:#fff;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow:0 0 30px rgba(255,0,130,.5);
+    transition:.3s;
+}
+
+.open-button:hover{
+    transform:scale(1.08);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 20px;
+    position:relative;
+}
+
+.hero-content{
+    max-width:1000px;
+}
+
+.hero-small{
+    letter-spacing:6px;
+    text-transform:uppercase;
+    color:#ffacd7;
+    font-size:16px;
+}
+
+.hero h1{
+    font-size:clamp(50px,10vw,110px);
+    margin:20px 0;
+    background:linear-gradient(90deg,#ff3d9a,#fff,#ff78be);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    text-shadow:0 0 40px rgba(255,0,130,.3);
+}
+
+.hero h2{
+    font-size:clamp(25px,5vw,45px);
+    color:#ffe2f1;
+}
+
+.hero p{
+    max-width:750px;
+    margin:25px auto;
+    line-height:1.9;
+    font-size:19px;
+    color:#f8dbea;
+}
+
+.scroll{
+    margin-top:50px;
+    animation:updown 2s infinite;
+    color:#ff8ec7;
+}
+
+@keyframes updown{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(12px);}
+}
+
+/* =========================
+   COMMON SECTIONS
+========================= */
+
+section{
+    width:100%;
+    min-height:80vh;
+    padding:100px 20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.section-container{
+    width:min(1100px,95%);
+    text-align:center;
+}
+
+.section-label{
+    color:#ff69b4;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    font-size:14px;
+}
+
+.section-title{
+    font-size:clamp(35px,6vw,65px);
+    margin:15px 0 25px;
+    color:#fff;
+}
+
+.section-text{
+    max-width:800px;
+    margin:auto;
+    color:#eacddd;
+    font-size:18px;
+    line-height:1.9;
+}
+
+/* =========================
+   LOVE CARDS
+========================= */
+
+.love-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+    margin-top:50px;
+}
+
+.love-card{
+    padding:35px 25px;
+    min-height:270px;
+    border-radius:25px;
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.13);
+    backdrop-filter:blur(15px);
+    transition:.4s;
+}
+
+.love-card:hover{
+    transform:translateY(-12px) scale(1.02);
+    box-shadow:0 20px 50px rgba(255,0,130,.2);
+}
+
+.love-icon{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.love-card h3{
+    color:#ff9bce;
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.love-card p{
+    color:#e9d4e1;
+    line-height:1.7;
+}
+
+/* =========================
+   MEMORY PHOTOS
+========================= */
+
+.photo-grid{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:18px;
+    margin-top:45px;
+    width:100%;
+}
+
+.photo-card{
+    overflow:hidden;
+    border-radius:25px;
+}
+
+.photo{
+    height:340px;
+    border-radius:25px;
+    overflow:hidden;
+    border:2px solid rgba(255,255,255,.15);
+    background:linear-gradient(135deg,#3c003c,#190022);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+    color:#ffacd7;
+    transition:.4s;
+    box-shadow:0 15px 45px rgba(0,0,0,.25);
+}
+
+.photo:hover{
+    transform:scale(1.02);
+    box-shadow:0 0 40px rgba(255,0,130,.3);
+}
+
+.photo img{
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+}
+
+
+
+/* =========================
+   CAKE
+========================= */
+
+.cake-section{
+    min-height:100vh;
+    background:radial-gradient(circle at center,rgba(255,0,130,.12),transparent 50%);
+}
+
+.cake{
+    width:250px;
+    height:220px;
+    position:relative;
+    margin:50px auto 20px;
+}
+
+.cake-bottom{
+    position:absolute;
+    bottom:0;
+    width:250px;
+    height:100px;
+    background:linear-gradient(#ff5ba7,#c90062);
+    border-radius:0 0 30px 30px;
+}
+
+.cake-middle{
+    position:absolute;
+    bottom:80px;
+    left:15px;
+    width:220px;
+    height:70px;
+    background:linear-gradient(#ff91c5,#ed3c8c);
+    border-radius:20px;
+}
+
+.cream{
+    position:absolute;
+    top:-12px;
+    left:-15px;
+    width:250px;
+    height:30px;
+    background:#fff0f8;
+    border-radius:50%;
+}
+
+.candle{
+    position:absolute;
+    bottom:145px;
+    width:16px;
+    height:65px;
+    background:#fff;
+    border-radius:6px;
+    z-index:3;
+}
+
+.candle:nth-child(1){left:70px;}
+.candle:nth-child(2){left:117px;}
+.candle:nth-child(3){left:164px;}
+
+.flame{
+    position:absolute;
+    top:-28px;
+    left:0;
+    width:18px;
+    height:27px;
+    background:#ffd43b;
+    border-radius:50% 50% 50% 0;
+    transform:rotate(-45deg);
+    box-shadow:0 0 25px #ff9d00;
+    animation:flicker .5s infinite alternate;
+}
+
+@keyframes flicker{
+    from{transform:rotate(-45deg) scale(1);}
+    to{transform:rotate(-45deg) scale(1.2);}
+}
+
+/* =========================
+   LOVE LETTER
+========================= */
+
+.letter{
+    max-width:850px;
+    margin:45px auto;
+    padding:45px;
+    background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.03));
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:30px;
+    text-align:left;
+    line-height:2;
+    color:#f7dce9;
+    box-shadow:0 20px 60px rgba(0,0,0,.25);
+}
+
+.letter strong{
+    color:#ff8ec7;
+}
+
+/* =========================
+   PROMISES
+========================= */
+
+.promise-list{
+    max-width:750px;
+    margin:40px auto;
+    text-align:left;
+}
+
+.promise{
+    margin:18px 0;
+    padding:20px 25px;
+    border-left:4px solid #ff4fa3;
+    background:rgba(255,255,255,.05);
+    border-radius:0 15px 15px 0;
+    color:#f2d8e5;
+}
+
+/* =========================
+   FINAL
+========================= */
+
+.final{
+    min-height:100vh;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.final h1{
+    font-size:clamp(45px,9vw,95px);
+    background:linear-gradient(90deg,#ff4fa3,#fff,#ff4fa3);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+}
+
+.final p{
+    max-width:750px;
+    margin:25px auto;
+    font-size:20px;
+    line-height:2;
+    color:#f8ddea;
+}
+
+.forever{
+    font-size:70px;
+    margin:30px 0;
+    animation:heartbeat 1.5s infinite;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    padding:35px 20px;
+    text-align:center;
+    color:#cfaabd;
+    background:#050008;
+}
+
+/* =========================
+   FIREWORKS
+========================= */
+
+.firework-container{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:20;
+}
+
+.firework-rocket{
+    position:absolute;
+    width:4px;
+    height:35px;
+    border-radius:50%;
+    background:#fff;
+    box-shadow:0 0 10px #fff,0 0 20px #ff4fa3;
+    animation:rocketUp 1s linear forwards;
+}
+
+@keyframes rocketUp{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-65vh);
+        opacity:1;
+    }
+}
+
+.firework-spark{
+    position:absolute;
+    width:5px;
+    height:5px;
+    border-radius:50%;
+    background:#fff;
+    box-shadow:0 0 12px #fff,0 0 20px #ff4fa3;
+    animation:sparkMove 1.4s ease-out forwards;
+}
+
+@keyframes sparkMove{
+    0%{
+        transform:translate(0,0) scale(1);
+        opacity:1;
+    }
+    100%{
+        transform:translate(var(--x),var(--y)) scale(0);
+        opacity:0;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:700px){
+    section{
+        padding:75px 15px;
+    }
+
+    .letter{
+        padding:25px;
+    }
+
+    .love-card{
+        min-height:auto;
+    }
+
+    .photo-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+    .photo{
+        height:300px;
+    }
+
+    .open-box{
+        padding:40px 18px;
+    }
+}
+
+@media(max-width:450px){
+    .photo-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+/* =========================
+   EXTRA SPECIAL FEATURES
+========================= */
+
+.special-section{
+    min-height:90vh;
+    background:radial-gradient(circle at center,rgba(255,72,169,.13),transparent 55%);
+}
+
+.special-card{
+    max-width:900px;
+    margin:35px auto 0;
+    padding:35px 25px;
+    border-radius:30px;
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.14);
+    backdrop-filter:blur(18px);
+    box-shadow:0 20px 70px rgba(0,0,0,.25);
+}
+
+.reasons-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:16px;
+    margin-top:30px;
+}
+
+.reason{
+    padding:22px 15px;
+    border-radius:20px;
+    background:rgba(255,255,255,.05);
+    color:#ffe0ef;
+    transition:.35s;
+}
+
+.reason:hover{
+    transform:translateY(-8px);
+    background:rgba(255,105,180,.12);
+}
+
+.reason span{
+    display:block;
+    font-size:32px;
+    margin-bottom:8px;
+}
+
+.secret-button,
+.wish-button{
+    border:0;
+    padding:16px 28px;
+    border-radius:50px;
+    margin-top:25px;
+    cursor:pointer;
+    color:#fff;
+    font-size:17px;
+    font-weight:700;
+    background:linear-gradient(45deg,#ff167d,#a000ff);
+    box-shadow:0 0 30px rgba(255,0,130,.3);
+    transition:.3s;
+}
+
+.secret-button:hover,
+.wish-button:hover{
+    transform:scale(1.06);
+}
+
+.secret-message{
+    display:none;
+    margin:25px auto 0;
+    max-width:700px;
+    padding:25px;
+    border-radius:22px;
+    background:rgba(255,105,180,.10);
+    border:1px solid rgba(255,180,220,.2);
+    color:#ffe5f2;
+    line-height:1.9;
+    animation:secretReveal .8s ease;
+}
+
+@keyframes secretReveal{
+    from{opacity:0;transform:translateY(15px) scale(.96);}
+    to{opacity:1;transform:translateY(0) scale(1);}
+}
+
+/* Surprise gift */
+.gift{
+    width:120px;
+    height:100px;
+    margin:40px auto 10px;
+    position:relative;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.gift:hover{
+    transform:translateY(-8px) rotate(-2deg);
+}
+
+.gift-box{
+    position:absolute;
+    bottom:0;
+    width:120px;
+    height:75px;
+    border-radius:8px;
+    background:linear-gradient(135deg,#ff4fa3,#c90062);
+}
+
+.gift-lid{
+    position:absolute;
+    top:12px;
+    left:-7px;
+    width:134px;
+    height:25px;
+    border-radius:7px;
+    background:#ff78b9;
+    z-index:2;
+}
+
+.gift-ribbon-v{
+    position:absolute;
+    left:49px;
+    bottom:0;
+    width:22px;
+    height:100%;
+    background:#ffd35c;
+    z-index:3;
+}
+
+.gift-ribbon-h{
+    position:absolute;
+    left:0;
+    top:12px;
+    width:100%;
+    height:18px;
+    background:#ffd35c;
+    z-index:4;
+}
+
+.gift-bow{
+    position:absolute;
+    top:-15px;
+    left:39px;
+    font-size:40px;
+    z-index:5;
+}
+
+.gift-text{
+    color:#ffb1d7;
+    font-size:15px;
+}
+
+/* Smile meter */
+.smile-meter{
+    width:min(600px,90%);
+    height:16px;
+    margin:25px auto 10px;
+    border-radius:30px;
+    overflow:hidden;
+    background:rgba(255,255,255,.1);
+}
+
+.smile-fill{
+    width:0;
+    height:100%;
+    border-radius:30px;
+    background:linear-gradient(90deg,#ff4fa3,#ffd45c,#7dffb2);
+    transition:width 1.5s ease;
+}
+
+.smile-result{
+    min-height:30px;
+    color:#ffdceb;
+    font-size:18px;
+    line-height:1.7;
+}
+
+/* Floating final love note */
+.love-note{
+    position:fixed;
+    left:50%;
+    bottom:28px;
+    transform:translateX(-50%) translateY(120px);
+    width:min(700px,90%);
+    padding:16px 22px;
+    border-radius:50px;
+    background:rgba(35,0,30,.9);
+    border:1px solid rgba(255,145,202,.35);
+    backdrop-filter:blur(12px);
+    text-align:center;
+    color:#ffe7f3;
+    z-index:50;
+    opacity:0;
+    transition:.7s;
+    pointer-events:none;
+    box-shadow:0 10px 40px rgba(0,0,0,.35);
+}
+
+.love-note.show{
+    opacity:1;
+    transform:translateX(-50%) translateY(0);
+}
+
+/* Hearts burst */
+.burst-heart{
+    position:fixed;
+    pointer-events:none;
+    z-index:60;
+    font-size:25px;
+    animation:burstHeart 1.8s ease-out forwards;
+}
+
+@keyframes burstHeart{
+    0%{
+        transform:translate(0,0) scale(.4) rotate(0);
+        opacity:1;
+    }
+    100%{
+        transform:translate(var(--bx),var(--by)) scale(1.3) rotate(360deg);
+        opacity:0;
+    }
+}
+
+@media(max-width:700px){
+    .reasons-grid{
+        grid-template-columns:1fr;
+    }
+
+    .special-card{
+        padding:28px 17px;
+    }
+
+    .love-note{
+        bottom:15px;
+        border-radius:22px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Moving love symbols -->
+<div class="love-background" id="loveBackground"></div>
+
+<!-- Fireworks -->
+<div class="firework-container" id="fireworkContainer"></div>
+
+<!-- =========================
+     OPENING SCREEN
+========================= -->
+
+<div id="opening">
+    <div class="open-box">
+        <div class="open-heart">❤️</div>
+
+        <h1>For My Beautiful Love</h1>
+
+        <p>
+            I made something special for you...
+            because an ordinary birthday wish
+            could never describe how much you mean to me. 🌹
+        </p>
+
+        <button class="open-button" onclick="openSurprise()">
+            💌 Click To Open Your Surprise
+        </button>
+    </div>
+</div>
+
+<!-- =========================
+     MAIN WEBSITE
+========================= -->
+
+<div id="main">
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-small">
+            A message from my heart ❤️
+        </div>
+
+        <h1>Happy Birthday<br>In Advance</h1>
+
+        <h2>To The Love Who Owns My Heart 👑</h2>
+
+        <p>
+            Your birthday may still be coming...
+            but my heart has already started celebrating
+            because the world became more beautiful
+            on the day you were born. ❤️
+        </p>
+
+        <div class="scroll">
+            ↓ Scroll slowly, my love ↓
+        </div>
+    </div>
+</section>
+
+<!-- ALL TYPES OF LOVE -->
+<section>
+    <div class="section-container">
+        <div class="section-label">
+            Everything You Are To Me
+        </div>
+
+        <h2 class="section-title">
+            My Love Has Many Forms ❤️
+        </h2>
+
+        <p class="section-text">
+            Loving you isn't only about saying "I love you".
+            It is about caring, respecting, supporting,
+            trusting, understanding, protecting,
+            appreciating and choosing you every day.
+        </p>
+
+        <div class="love-grid">
+
+            <div class="love-card">
+                <div class="love-icon">❤️</div>
+                <h3>Romantic Love</h3>
+                <p>
+                    You make my heart beat differently.
+                    Your smile can turn an ordinary moment
+                    into something unforgettable.
+                </p>
+            </div>
+
+            <div class="love-card">
+                <div class="love-icon">🫂</div>
+                <h3>Caring Love</h3>
+                <p>
+                    I want to know when you're happy,
+                    when you're tired, when you're worried,
+                    and when you simply need someone beside you.
+                </p>
+            </div>
+
+            <div class="love-card">
+                <div class="love-icon">🤝</div>
+                <h3>Friendship Love</h3>
+                <p>
+                    Before being my love, I want you to always
+                    feel that you have a best friend in me.
+                    Someone you can laugh and talk with.
+                </p>
+            </div>
+
+            <div class="love-card">
+                <div class="love-icon">👑</div>
+                <h3>Respect</h3>
+                <p>
+                    Your dreams, opinions, choices and feelings
+                    matter to me. I will always respect the
+                    beautiful person you are.
+                </p>
+            </div>
+
+            <div class="love-card">
+                <div class="love-icon">🛡️</div>
+                <h3>Protective Love</h3>
+                <p>
+                    I want to be someone who gives you comfort,
+                    safety and strength when life becomes difficult.
+                </p>
+            </div>
+
+            <div class="love-card">
+                <div class="love-icon">🌷</div>
+                <h3>Appreciation</h3>
+                <p>
+                    I appreciate every little thing about you:
+                    your smile, your kindness, your personality,
+                    your heart and the way you make me feel.
+                </p>
+            </div>
+
+            <div class="love-card">
+                <div class="love-icon">🤞</div>
+                <h3>Trust</h3>
+                <p>
+                    Real love needs trust. I want us to always
+                    be honest, understanding and strong together.
+                </p>
+            </div>
+
+            <div class="love-card">
+                <div class="love-icon">♾️</div>
+                <h3>Forever Love</h3>
+                <p>
+                    My favorite thought is not only loving you today,
+                    but creating beautiful memories with you
+                    for many birthdays to come.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- BIRTHDAY CAKE -->
+<section class="cake-section">
+    <div class="section-container">
+
+        <div class="section-label">
+            Make A Wish
+        </div>
+
+        <h2 class="section-title">
+            A Cake For My Queen 🎂
+        </h2>
+
+        <p class="section-text">
+            Close your eyes, make your biggest wish,
+            and remember that someone somewhere is
+            wishing for your happiness too. ❤️
+        </p>
+
+        <div class="cake">
+
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+
+            <div class="cake-middle">
+                <div class="cream"></div>
+            </div>
+
+            <div class="cake-bottom"></div>
+
+        </div>
+
+        <h2 style="color:#ff9ccc;">
+            🎂 Happy Birthday In Advance, My Love ❤️
+        </h2>
+
+    </div>
+</section>
+
+<!-- LOVE LETTER -->
+<section>
+    <div class="section-container">
+
+        <div class="section-label">
+            From My Heart
+        </div>
+
+        <h2 class="section-title">
+            A Little Letter For You 💌
+        </h2>
+
+        <div class="letter">
+
+            My beautiful girl,
+
+            <br><br>
+
+            I know your birthday hasn't arrived yet,
+            but I couldn't keep these feelings inside my heart.
+
+            <br><br>
+
+            <strong>You are more than just someone I love.</strong>
+
+            <br><br>
+
+            You are the person I want to tell my good news to.
+            You are the person whose smile I want to protect.
+            You are the person I want to support when things
+            become difficult.
+
+            <br><br>
+
+            I love the way you make me smile.
+            I love the way your presence can make everything
+            feel a little better.
+
+            <br><br>
+
+            I love your beautiful side,
+            but I also want you to know that you don't have
+            to be perfect around me.
+
+            <br><br>
+
+            You can be tired.
+            You can be emotional.
+            You can have bad days.
+            You can be yourself.
+
+            <br><br>
+
+            And I hope you always remember:
+
+            <br><br>
+
+            <strong>
+                You are enough.
+                You are precious.
+                You are beautiful.
+                You are deeply appreciated.
+                And you deserve happiness.
+            </strong>
+
+            <br><br>
+
+            On your birthday, I don't just wish you gifts.
+            I wish you peace in your heart,
+            confidence in yourself,
+            success in your dreams,
+            and countless reasons to smile.
+
+            <br><br>
+
+            And if life allows me one beautiful wish,
+            I hope I get to celebrate many more birthdays
+            with you.
+
+            <br><br>
+
+            With all my heart,
+
+            <br>
+
+            <strong>
+                The person who loves you ❤️
+            </strong>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROMISES -->
+<section>
+    <div class="section-container">
+
+        <div class="section-label">
+            My Promises
+        </div>
+
+        <h2 class="section-title">
+            Things I Want You To Know 🤞❤️
+        </h2>
+
+        <div class="promise-list">
+
+            <div class="promise">
+                ❤️ I promise to appreciate the little things about you.
+            </div>
+
+            <div class="promise">
+                🫂 I promise to listen when you need someone.
+            </div>
+
+            <div class="promise">
+                🌷 I promise to respect your dreams and choices.
+            </div>
+
+            <div class="promise">
+                🤝 I promise to support you when life gets difficult.
+            </div>
+
+            <div class="promise">
+                😊 I promise to give you reasons to smile whenever I can.
+            </div>
+
+            <div class="promise">
+                🔐 I promise to value your trust.
+            </div>
+
+            <div class="promise">
+                🌎 I promise to encourage you to chase your dreams.
+            </div>
+
+            <div class="promise">
+                ❤️ And above everything, I promise to always
+                treat your heart with care.
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FUTURE -->
+<section>
+    <div class="section-container">
+
+        <div class="section-label">
+            Our Future
+        </div>
+
+        <h2 class="section-title">
+            More Birthdays. More Memories. More Love. ♾️
+        </h2>
+
+        <p class="section-text">
+
+            Today I'm wishing you a happy birthday in advance.
+
+            <br><br>
+
+            But secretly, I'm also wishing that someday
+            we look back at this message and smile because
+            we've created hundreds of beautiful memories
+            together.
+
+            <br><br>
+
+            I want more conversations.
+            More laughs.
+            More silly moments.
+            More photos.
+            More celebrations.
+            More surprises.
+            More unforgettable days.
+
+            <br><br>
+
+            And most importantly...
+
+            <br><br>
+
+            <strong style="color:#ff8fc7;">
+                More love. ❤️
+            </strong>
+
+        </p>
+    </div>
+</section>
+
+
+<!-- =========================
+     EXTRA SPECIAL SURPRISE
+========================= -->
+
+<section class="special-section">
+    <div class="section-container">
+
+        <div class="section-label">
+            Something I Made Just For You
+        </div>
+
+        <h2 class="section-title">
+            I saved one more little piece of my heart here… just for you. ❤️✨
+        </h2>
+
+        <div class="special-card">
+
+            <p class="section-text">
+                I wanted this page to be more than a birthday wish.
+                I wanted it to feel like a tiny world made especially
+                for you — full of love, memories, smiles and surprises. 🌷
+            </p>
+
+            <div class="reasons-grid">
+
+                <div class="reason">
+                    <span>😊</span>
+                    Your smile makes ordinary days special.
+                </div>
+
+                <div class="reason">
+                    <span>🌹</span>
+                    Your heart is one of my favorite things about you.
+                </div>
+
+                <div class="reason">
+                    <span>✨</span>
+                    You bring a little magic into my life.
+                </div>
+
+                <div class="reason">
+                    <span>🫂</span>
+                    Your presence feels like comfort.
+                </div>
+
+                <div class="reason">
+                    <span>👑</span>
+                    You deserve to feel special every single day.
+                </div>
+
+                <div class="reason">
+                    <span>♾️</span>
+                    Every beautiful memory with you matters to me.
+                </div>
+
+            </div>
+
+            <button class="secret-button" onclick="openSecretMessage()">
+                💌 Open One Secret Message
+            </button>
+
+            <div class="secret-message" id="secretMessage">
+                If you are smiling right now, then this little surprise
+                has already succeeded. 🥹❤️
+
+                <br><br>
+
+                But here is my secret:
+
+                <br><br>
+
+                <strong>
+                    My favorite part of this whole birthday surprise
+                    isn't the animation, the fireworks, the cake or the photos.
+                    It's you. ❤️
+                </strong>
+
+                <br><br>
+
+                I hope whenever you come back to this page,
+                you remember that you are deeply loved,
+                appreciated and precious.
+            </div>
+
+            <div class="gift" onclick="openGift()" aria-label="Open surprise gift">
+                <div class="gift-bow">🎀</div>
+                <div class="gift-lid"></div>
+                <div class="gift-box"></div>
+                <div class="gift-ribbon-v"></div>
+                <div class="gift-ribbon-h"></div>
+            </div>
+
+            <div class="gift-text">
+                🎁 Tap the gift for a tiny surprise
+            </div>
+
+            <button class="wish-button" onclick="makeBirthdayWish()">
+                ✨ Make A Wish My love ✨
+            </button>
+
+            <div class="smile-meter">
+                <div class="smile-fill" id="smileFill"></div>
+            </div>
+
+            <div class="smile-result" id="smileResult">
+                Your happiness meter is waiting... ❤️
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FINAL MESSAGE -->
+<section class="final">
+    <div class="section-container">
+
+        <div class="forever">
+            ❤️
+        </div>
+
+        <h1>
+            Happy Birthday<br>
+            In Advance
+        </h1>
+
+        <p>
+
+            To the love who makes my world brighter,
+            my heart happier and my life more beautiful...
+
+            <br><br>
+
+            I hope your birthday is as beautiful
+            as your heart.
+
+            <br><br>
+
+            I hope your smile never disappears.
+
+            <br><br>
+
+            I hope every dream you have
+            finds its way to you.
+
+            <br><br>
+
+            And I hope you always know
+            that somewhere in this world,
+            there is someone who cares about you,
+            believes in you,
+            respects you,
+            supports you,
+            appreciates you,
+            and loves you with all his heart.
+
+            <br><br>
+
+            <strong style="color:#ff79bb;font-size:25px;">
+                Happy Birthday In Advance,
+                My Beautiful Girl. 👑❤️
+            </strong>
+
+        </p>
+
+        <div class="forever">
+            ♾️❤️♾️
+        </div>
+
+        <p>
+            Not just today.<br>
+            Not just tomorrow.<br>
+            But in every beautiful chapter that comes next. ❤️
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    Made with ❤️, memories, dreams and endless love.
+    <br><br>
+    🌹 For The Most Special Love 🌹
+</footer>
+
+</div>
+
+<script>
+/* =========================
+   OPEN SURPRISE
+========================= */
+
+function openSurprise(){
+    const opening=document.getElementById("opening");
+    const main=document.getElementById("main");
+
+    opening.style.opacity="0";
+
+    setTimeout(function(){
+        opening.style.display="none";
+        main.style.display="block";
+        birthdayFireworks();
+    },1200);
+}
+
+/* =========================
+   MOVING LOVE SYMBOLS
+========================= */
+
+const loveSymbols=[
+    "❤️","💕","💖","💗","💓","💞","💘",
+    "💝","💟","💋","😘","🥰","😍","🌹",
+    "🌷","🌸","✨","💫","🦋","💎"
+];
+
+function createLoveSymbol(){
+    const container=document.getElementById("loveBackground");
+    const symbol=document.createElement("div");
+
+    symbol.className="love-symbol";
+
+    symbol.innerHTML=
+        loveSymbols[Math.floor(Math.random()*loveSymbols.length)];
+
+    symbol.style.left=Math.random()*100+"vw";
+    symbol.style.fontSize=(18+Math.random()*35)+"px";
+
+    const duration=6+Math.random()*9;
+    symbol.style.animationDuration=duration+"s";
+
+    container.appendChild(symbol);
+
+    setTimeout(function(){
+        symbol.remove();
+    },(duration+2)*1000);
+}
+
+for(let i=0;i<25;i++){
+    setTimeout(createLoveSymbol,i*150);
+}
+
+setInterval(createLoveSymbol,350);
+
+/* =========================
+   FIREWORKS
+========================= */
+
+function createFirework(x,y){
+
+    const container=document.getElementById("fireworkContainer");
+    const sparkCount=42;
+
+    for(let i=0;i<sparkCount;i++){
+
+        const spark=document.createElement("div");
+        spark.className="firework-spark";
+
+        spark.style.left=x+"px";
+        spark.style.top=y+"px";
+
+        const angle=Math.random()*Math.PI*2;
+        const distance=70+Math.random()*190;
+
+        spark.style.setProperty(
+            "--x",
+            Math.cos(angle)*distance+"px"
+        );
+
+        spark.style.setProperty(
+            "--y",
+            Math.sin(angle)*distance+"px"
+        );
+
+        container.appendChild(spark);
+
+        setTimeout(function(){
+            spark.remove();
+        },1500);
+    }
+}
+
+/* Rocket + explosion */
+
+function launchFirework(){
+
+    const container=document.getElementById("fireworkContainer");
+
+    const x=80+Math.random()*(window.innerWidth-160);
+    const startY=window.innerHeight+30;
+    const targetY=100+Math.random()*window.innerHeight*.45;
+
+    const rocket=document.createElement("div");
+    rocket.className="firework-rocket";
+    rocket.style.left=x+"px";
+    rocket.style.top=startY+"px";
+
+    container.appendChild(rocket);
+
+    const travelTime=900;
+
+    setTimeout(function(){
+
+        rocket.remove();
+        createFirework(x,targetY);
+
+    },travelTime);
+}
+
+function birthdayFireworks(){
+
+    for(let i=0;i<10;i++){
+        setTimeout(function(){
+            launchFirework();
+        },i*220);
+    }
+}
+
+/* Fireworks periodically after opening */
+setInterval(function(){
+
+    const main=document.getElementById("main");
+
+    if(main.style.display==="block"){
+        launchFirework();
+    }
+
+},2500);
+
+/* =========================
+   CLICK = FIREWORK
+========================= */
+
+document.addEventListener("click",function(event){
+
+    if(
+        event.target.tagName==="BUTTON" ||
+        event.target.closest(".photo")
+    ){
+        return;
+    }
+
+    createFirework(event.clientX,event.clientY);
+});
+
+/* =========================
+   EXTRA SPECIAL INTERACTIONS
+========================= */
+
+function showLoveNote(message){
+    const note=document.getElementById("loveNote");
+    note.textContent=message;
+    note.classList.add("show");
+
+    setTimeout(function(){
+        note.classList.remove("show");
+    },4500);
+}
+
+function heartBurst(x,y){
+    const hearts=["❤️","💖","💕","💗","💞","🌹","✨","🥰"];
+
+    for(let i=0;i<22;i++){
+        const heart=document.createElement("div");
+        heart.className="burst-heart";
+        heart.textContent=hearts[Math.floor(Math.random()*hearts.length)];
+
+        heart.style.left=x+"px";
+        heart.style.top=y+"px";
+
+        const angle=Math.random()*Math.PI*2;
+        const distance=70+Math.random()*220;
+
+        heart.style.setProperty("--bx",Math.cos(angle)*distance+"px");
+        heart.style.setProperty("--by",Math.sin(angle)*distance+"px");
+
+        document.body.appendChild(heart);
+
+        setTimeout(function(){
+            heart.remove();
+        },1900);
+    }
+}
+
+function openSecretMessage(){
+    const message=document.getElementById("secretMessage");
+    const button=document.querySelector(".secret-button");
+
+    if(message.style.display==="block"){
+        message.style.display="none";
+        button.textContent="💌 Open One Secret Message";
+        return;
+    }
+
+    message.style.display="block";
+    button.textContent="💖 Close Secret Message";
+
+    heartBurst(window.innerWidth/2,window.innerHeight/2);
+    birthdayFireworks();
+
+    showLoveNote("🥰 If she is smiling, mission accomplished! ❤️");
+}
+
+function openGift(){
+    heartBurst(window.innerWidth/2,window.innerHeight*.65);
+    createFirework(window.innerWidth/2,window.innerHeight*.35);
+
+    showLoveNote(
+        "🎁 Your gift contains something priceless: another reason to smile. ❤️"
+    );
+}
+
+function makeBirthdayWish(){
+    const fill=document.getElementById("smileFill");
+    const result=document.getElementById("smileResult");
+
+    fill.style.width="100%";
+
+    result.innerHTML=
+        "✨ Wish sent to the universe! May your birthday be filled with happiness, love, success, laughter and beautiful memories. ❤️";
+
+    heartBurst(window.innerWidth/2,window.innerHeight/2);
+    birthdayFireworks();
+
+    showLoveNote("🎂 Birthday wish activated! Let your smile shine brighter. ❤️");
+}
+
+/* Add a special heart burst when a photo is clicked */
+document.querySelectorAll(".photo").forEach(function(photo){
+    photo.addEventListener("click",function(event){
+        heartBurst(event.clientX,event.clientY);
+        showLoveNote("📸 Another beautiful memory with the love of my life. ❤️");
+    });
+});
+
+</script>
+
+
+<div class="love-note" id="loveNote">
+    ❤️ Reminder: You are someone's favorite reason to smile.
+</div>
+
+</body>
+</html>
